@@ -2,7 +2,7 @@
 
 ![BrightBlog front page](https://github.com/ArbaazPatwari/BrightBlog-2024/blob/master/Images/thumbnail.png)
 
-A small/ rudimentary blog website from the Couch to Coder programme by Bright Network 
+A small/ rudimentary blog website from the Couch to Coder programme by Bright Network. It has includes the flexbox CSS layout which I did not try before.
 
 #### Language: HTML, CSS, JS
 #### Code Editor: VS Code
