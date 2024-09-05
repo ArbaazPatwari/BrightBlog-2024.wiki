@@ -1,9 +1,3 @@
-| Author | Details |
-|:--- |:--- |
-| Name: | Arbaaz Patwari |
-| Programme: | Bright Network |
-| Started: | August 2024 |
-
 # Portfolio
 
 ![BrightBlog front page](https://github.com/ArbaazPatwari/BrightBlog-2024/blob/master/Images/thumbnail.png)
